@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luma Programming Language</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0f0f0f;
+      color: #f8f8f8;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    header {
+      padding: 40px 20px;
+    }
+    h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+      color: #7ad0ff;
+    }
+    h2 {
+      color: #9ad8ff;
+    }
+    .section {
+      width: 90%;
+      max-width: 800px;
+      background: #1a1a1a;
+      padding: 25px;
+      border-radius: 12px;
+      margin: 20px 0;
+      box-shadow: 0 0 12px rgba(0,0,0,0.5);
+    }
+    code {
+      background: #222;
+      padding: 4px 6px;
+      border-radius: 6px;
+      color: #d0eaff;
+      display: block;
+      text-align: left;
+      white-space: pre-wrap;
+    }
+    footer {
+      margin: 40px 0;
+      opacity: 0.6;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Luma Language</h1>
+    <h2>Lightweight. Modern. Lua-Style Syntax.</h2>
+  </header>
+
+  <div class="section">
+    <h2>What is Luma?</h2>
+    <p>Luma is a modern programming language based on Lua syntax created by Steven. Designed for web, AI scripting, applications, and game logic.</p>
+  </div>
+
+  <div class="section">
+    <h2>Hello World</h2>
+    <code>print("Hello World from Luma!")</code>
+  </div>
+
+  <div class="section">
+    <h2>Basic Syntax</h2>
+    <code>
+let name = "Steven"
+let age = 14
+
+func hello(user)
+    print("Hello, " .. user .. "!")
+end
+
+hello(name)
+    </code>
+  </div>
+
+  <div class="section">
+    <h2>String Interpolation</h2>
+    <code>
+let user = "Kenzo"
+print($"Welcome, {user}!")
+    </code>
+  </div>
+
+  <footer>
+    © 2025 Luma Programming Language — Created by Steven
+  </footer>
+</body>
+</html>
